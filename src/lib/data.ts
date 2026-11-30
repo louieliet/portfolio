@@ -214,7 +214,6 @@ export const projects = [
     link: "https://www.lumaproductivity.app/",
     linkLabel: "Visit Luma",
     images: ["/projects/luma-cover.svg"],
-    heroShot: "/projects/luma/day-home.webp",
     card: { kind: "wide", media: ["/projects/luma-cover.svg"], chips: ["iOS", "App Store", "Co-founder"] },
     imageAspect: "9/16",
     mascot: { mov: "/projects/luma/odi-flower.mov", webm: "/projects/luma/odi-flower.webm", poster: "/projects/luma/odi-flower-still.webp" },
